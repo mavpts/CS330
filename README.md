@@ -14,7 +14,7 @@ How do I approach developing programs?
 I like to get the code to compile and run early, even if it looks ugly. After that, I change one thing at a time and read the actual error messages instead of guessing. I also keep backups or notes of what changed so I can roll back fast.
 
 What new development strategies did you use while working on your 3D scene?
-I used loops to place the chessboard squares and build repeating parts instead of copy-pasting dozens of blocks by hand. I also added a key-press guard for the `M` toggle so tapping once switches between orthographic and perspective view without flickering. Checking file paths and matching header declarations to `.cpp` files became a big habit too.
+I used loops to place the chessboard squares and build repeating parts instead of copy-pasting dozens of blocks by hand. I also added a key-press guard for the M toggle so tapping once switches between orthographic and perspective view without flickering. Checking file paths and matching header declarations to .cpp files became a big habit too.
 
 How did iteration factor into your development?
 Iteration was basically the whole project. My first versions had missing texture declarations, weird seams on the pawn, stretched patterns, and a phantom light when I zeroed out a light source. Each pass fixed one problem and usually revealed the next one.
